@@ -11,8 +11,8 @@ plugins {
 group = "io.raskell.zentinel"
 version = "0.3.0"
 
-val grpcVersion = "1.68.1"
-val protobufVersion = "3.25.5"
+val grpcVersion = "1.86.0"
+val protobufVersion = "3.25.9"
 
 repositories {
     mavenCentral()
